@@ -1,0 +1,18 @@
+Apache Maven
+
+O que é o Apache Maven?
+
+O Apache Maven é uma ferramenta utilizada para gerenciar o build (processo de construção) e as dependências de um projeto.
+
+Qual problema ele resolve?
+
+O Maven ajuda a:
+
+Auxiliar no empacotamento da aplicação;
+Compilar o projeto;
+Gerenciar as dependências através do arquivo POM (Project Object Model);
+Automatizar tarefas do processo de desenvolvimento;
+Facilitar a organização e compreensão do projeto pelos desenvolvedores;
+Fornecer informações sobre a qualidade do código e do projeto.
+
+Ele resolve principalmente o problema de gerenciar manualmente bibliotecas, configurações e etapas de construção de uma aplicação, tornando o desenvolvimento mais padronizado e eficiente.
